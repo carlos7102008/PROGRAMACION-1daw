@@ -1,0 +1,40 @@
+Ejercicio 50. Interpretar un diagrama UML
+
+Observa el siguiente diagrama:
+Producto
+--------------------------------
+- nombre: String
+- precio: double
+- stock: int
+--------------------------------
++ Producto(nombre: String, precio: double, stock: int)
++ getNombre(): String
++ getPrecio(): double
++ vender(cantidad: int): boolean
++ reponer(cantidad: int): void
+
+
+Responde:
+¿Cómo se llama la clase?
+Producto
+
+¿Cuántos atributos tiene?
+3 (nombre, precio y stock)
+
+¿Qué visibilidad tienen los atributos?
+Privada (indicada por el símbolo -)
+
+¿Cuántos métodos aparecen?
+5 operaciones en total (1 constructor y 4 métodos)
+
+¿Cuál es el constructor?
+Producto(nombre: String, precio: double, stock: int)
+
+¿Qué tipo de dato devuelve vender()?
+boolean
+
+¿Qué parámetros recibe reponer()?
+Un parámetro llamado cantidad de tipo int
+
+¿Qué atributos deberían implementarse como privados en Java?
+Todos (nombre, precio y stock),  para controlar el acceso y la modificación de los datos únicamente a través de los métodos de la clase.
